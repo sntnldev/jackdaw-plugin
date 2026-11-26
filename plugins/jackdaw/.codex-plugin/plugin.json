@@ -1,0 +1,31 @@
+{
+  "name": "jackdaw",
+  "version": "0.7.0+codex.20261102000000",
+  "description": "Jackdaw automatically gives Codex query-relevant workspace context through MCP and lifecycle hooks.",
+  "author": {
+    "name": "Sentinel Development Group, Inc.",
+    "url": "https://jackdaw.so"
+  },
+  "homepage": "https://jackdaw.so",
+  "repository": "https://github.com/sntnldev/jackdaw-plugin",
+  "mcpServers": {
+    "jackdaw": {
+      "url": "https://mcp.jackdaw.so/mcp/"
+    }
+  },
+  "interface": {
+    "displayName": "Jackdaw",
+    "shortDescription": "Relevant context for Codex",
+    "longDescription": "Loads query-relevant personal and project context automatically, with the Jackdaw MCP server available for fallback and deeper retrieval.",
+    "developerName": "Sentinel Development Group, Inc.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "MCP",
+      "Hooks"
+    ],
+    "websiteURL": "https://jackdaw.so",
+    "defaultPrompt": [
+      "Use my Jackdaw context for this coding task."
+    ]
+  }
+}

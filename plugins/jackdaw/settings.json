@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__jackdaw__get_context",
+      "mcp__jackdaw__read_evidence",
+      "mcp__jackdaw__query"
+    ]
+  }
+}

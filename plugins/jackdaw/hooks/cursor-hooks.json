@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "python3 \"${CURSOR_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client cursor --event SessionStart --format cursor"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "python3 \"${CURSOR_PLUGIN_ROOT}/scripts/jackdaw-cli\" capture --client cursor",
+        "timeout": 10
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "python3 \"${CURSOR_PLUGIN_ROOT}/scripts/jackdaw-cli\" capture --client cursor",
+        "timeout": 15
+      }
+    ]
+  }
+}

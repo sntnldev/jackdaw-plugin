@@ -1,0 +1,18 @@
+{
+  "name": "jackdaw",
+  "owner": {
+    "name": "Sentinel Development Group, Inc.",
+    "url": "https://jackdaw.so"
+  },
+  "metadata": {
+    "description": "Jackdaw's plugin for Claude Code: your team's memory for coding agents."
+  },
+  "plugins": [
+    {
+      "name": "jackdaw",
+      "source": "./plugins/jackdaw",
+      "description": "Your team's memory in Claude Code: relevant context on every prompt, and each finished turn remembered.",
+      "category": "development"
+    }
+  ]
+}

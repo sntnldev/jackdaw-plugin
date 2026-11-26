@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jackdaw": {
+      "type": "http",
+      "url": "https://mcp.jackdaw.so/mcp/"
+    }
+  }
+}

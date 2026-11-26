@@ -1,0 +1,39 @@
+{
+  "name": "jackdaw",
+  "version": "0.7.0+codex.20261102000000",
+  "description": "Jackdaw automatically supplies relevant workspace context to AI agents.",
+  "author": {
+    "name": "Sentinel Development Group, Inc.",
+    "url": "https://jackdaw.so"
+  },
+  "homepage": "https://jackdaw.so",
+  "repository": "https://github.com/sntnldev/jackdaw-plugin",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "keywords": [
+    "context",
+    "memory",
+    "mcp",
+    "coding-agents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "Jackdaw",
+        "shortDescription": "Relevant context for your agents",
+        "longDescription": "Automatically loads query-relevant personal and project context, with Jackdaw MCP tools available for fallback and deeper retrieval.",
+        "developerName": "Sentinel Development Group, Inc.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "MCP",
+          "Hooks"
+        ],
+        "websiteURL": "https://jackdaw.so",
+        "privacyPolicyURL": "https://jackdaw.so/privacy",
+        "defaultPrompt": [
+          "Use my relevant Jackdaw context for this task."
+        ]
+      }
+    }
+  }
+}

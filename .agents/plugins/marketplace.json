@@ -1,0 +1,20 @@
+{
+  "name": "jackdaw",
+  "interface": {
+    "displayName": "Jackdaw"
+  },
+  "plugins": [
+    {
+      "name": "jackdaw",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jackdaw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

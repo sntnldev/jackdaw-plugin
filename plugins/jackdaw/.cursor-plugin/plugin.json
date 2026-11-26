@@ -1,0 +1,19 @@
+{
+  "name": "jackdaw",
+  "version": "0.7.0+codex.20261102000000",
+  "description": "Jackdaw supplies relevant workspace context to Cursor.",
+  "author": {
+    "name": "Sentinel Development Group, Inc."
+  },
+  "homepage": "https://jackdaw.so",
+  "repository": "https://github.com/sntnldev/jackdaw-plugin",
+  "keywords": [
+    "context",
+    "memory",
+    "mcp",
+    "coding-agents"
+  ],
+  "rules": "./rules/",
+  "hooks": "./hooks/cursor-hooks.json",
+  "mcpServers": "./mcp.json"
+}

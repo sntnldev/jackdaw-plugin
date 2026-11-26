@@ -1,0 +1,56 @@
+{
+  "description": "Jackdaw context for every prompt, and session memory for every finished turn, in Claude Code.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event SessionStart",
+            "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event SessionStart",
+            "timeout": 12,
+            "statusMessage": "Loading Jackdaw context"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event UserPromptSubmit",
+            "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event UserPromptSubmit",
+            "timeout": 12,
+            "statusMessage": "Loading Jackdaw context"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event SubagentStart",
+            "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" context --client auto --event SubagentStart",
+            "timeout": 12,
+            "statusMessage": "Loading Jackdaw context for subagent"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" capture --client claude",
+            "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/scripts/jackdaw-cli\" capture --client claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

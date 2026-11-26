@@ -1,0 +1,17 @@
+{
+  "name": "so.jackdaw/jackdaw",
+  "title": "Jackdaw",
+  "description": "Your team's memory for AI tools: current, sourced context from Jackdaw's chat, wiki and tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://jackdaw.so/docs/using-your-context/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.jackdaw.so/mcp/"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/sntnldev/jackdaw-plugin",
+    "source": "github"
+  }
+}
