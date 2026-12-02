@@ -8,5 +8,7 @@
   },
   "homepage": "https://jackdaw.so",
   "repository": "https://github.com/sntnldev/jackdaw-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://jackdaw.so/privacy",
   "hooks": "./hooks/claude-hooks.json"
 }
