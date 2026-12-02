@@ -55,8 +55,9 @@ plugin directory or marketplace. The package contains:
 - portable `plugin.json` and `mcp.json` for Agent Plugins hosts including
   ChatGPT and Codex;
 - `.claude-plugin/plugin.json` plus `.mcp.json` for Claude Code;
-- `.codex-plugin/plugin.json` as a Codex compatibility fallback; and
-- `.cursor-plugin/plugin.json`, `rules/jackdaw.mdc`, and native Cursor hooks.
+- `.codex-plugin/plugin.json` as a Codex compatibility fallback;
+- `.cursor-plugin/plugin.json`, `rules/jackdaw.mdc`, and native Cursor hooks; and
+- `.antigravity-plugin/plugin.json`, `mcp_config.json`, `rules/AGENTS.md`, and `assets/logo.png` for Google Antigravity.
 
 The first MCP use opens the Jackdaw OAuth consent flow. Hooks require the user
 to trust the plugin before their commands run.

@@ -89,8 +89,8 @@ your team and their AI tools can read it. Turn session memory off at any time wi
 
 ## What it costs
 
-People are free, with no seat fees. AI work uses credits: an AI tool reading Jackdaw uses half a
-credit per 1,000 tokens it reads, and saving uses 1 credit per 1,000 characters. A workspace starts
+People are free, with no seat fees. AI work uses credits: an AI tool reading Jackdaw uses a quarter
+of a credit per 1,000 tokens it reads, and saving to Jackdaw is free. A workspace starts
 with 200 credits; after that, 1,000 credits cost $10. Current prices are on
 [jackdaw.so/pricing](https://jackdaw.so/pricing).
 

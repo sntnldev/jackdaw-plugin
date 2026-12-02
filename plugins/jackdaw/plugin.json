@@ -9,6 +9,13 @@
   "homepage": "https://jackdaw.so",
   "repository": "https://github.com/sntnldev/jackdaw-plugin",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "displayName": "Jackdaw",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What context do we have on this project and recent decisions?",
+    "What should I focus on today based on my Jackdaw workspace?",
+    "Remember this decision in my Jackdaw wiki"
+  ],
   "keywords": [
     "context",
     "memory",
