@@ -1,0 +1,21 @@
+{
+  "name": "jackdaw",
+  "version": "0.22.1",
+  "description": "Your team's memory in Claude: current, sourced context from Jackdaw's chat, wiki and connected tools, plus saving decisions and updating wiki pages.",
+  "license": "MIT",
+  "author": {
+    "name": "Sentinel Development Group, Inc.",
+    "email": "hello@sntnl.dev",
+    "url": "https://jackdaw.so"
+  },
+  "homepage": "https://jackdaw.so",
+  "repository": "https://github.com/sntnldev/jackdaw-plugin",
+  "keywords": [
+    "team-memory",
+    "wiki",
+    "knowledge-base",
+    "context",
+    "mcp",
+    "productivity"
+  ]
+}
