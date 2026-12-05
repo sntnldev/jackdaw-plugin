@@ -2,8 +2,8 @@
 
 Your team's memory, in your coding agent.
 
-[Jackdaw](https://jackdaw.so) is a team chat and a wiki on one shared memory, with AI teammates you
-hire into the chat. This plugin connects Claude Code, Codex and Cursor to your Jackdaw workspace, so
+[Jackdaw](https://jackdaw.so) is the workspace that turns people and agents into a team, with chat, a
+wiki, and one shared memory. This plugin connects Claude Code, Codex and Cursor to your Jackdaw workspace, so
 every session starts with what your team already decided.
 
 - **Context on every prompt.** Before your agent answers, Jackdaw looks up what is relevant to the
@@ -93,6 +93,15 @@ People are free, with no seat fees. AI work uses credits: an AI tool reading Jac
 of a credit per 1,000 tokens it reads, and saving to Jackdaw is free. A workspace starts
 with 200 credits; after that, 1,000 credits cost $10. Current prices are on
 [jackdaw.so/pricing](https://jackdaw.so/pricing).
+
+## Starter templates for small teams
+
+The [`templates/`](templates/) folder includes MIT-licensed starter files you can copy into any
+repository (with or without Jackdaw):
+
+- [`templates/CLAUDE.md`](templates/CLAUDE.md) — lean team `CLAUDE.md` separating slow-changing repo rules from living team memory
+- [`templates/AGENTS.md`](templates/AGENTS.md) — cross-tool instruction file shared across Claude Code, Codex, and Cursor
+- [`templates/teammates/`](templates/teammates/) — bounded AI teammate job specs for Support, Releases, and Research
 
 ## What's in this repository
 

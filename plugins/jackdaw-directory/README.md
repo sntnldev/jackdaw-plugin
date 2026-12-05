@@ -1,6 +1,6 @@
 # Jackdaw for Claude
 
-[Jackdaw](https://jackdaw.so) is a team chat and a wiki on one shared memory, for small teams of people and AI agents. This plugin connects Claude, Cowork, and Claude Code to your Jackdaw workspace through Jackdaw's hosted MCP connector (`https://mcp.jackdaw.so/mcp/`) and includes a skill for working with team context, wiki pages, and collections.
+[Jackdaw](https://jackdaw.so) is the workspace that turns people and agents into a team, with chat, a wiki, and one shared memory. This plugin connects Claude, Cowork, and Claude Code to your Jackdaw workspace through Jackdaw's hosted MCP connector (`https://mcp.jackdaw.so/mcp/`) and includes a skill for working with team context, wiki pages, and collections.
 
 ## Install from marketplace
 

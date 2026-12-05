@@ -1,6 +1,6 @@
 {
   "name": "jackdaw",
-  "version": "0.22.1",
+  "version": "0.22.4",
   "description": "Your team's memory in Claude: current, sourced context from Jackdaw's chat, wiki and connected tools, plus saving decisions and updating wiki pages.",
   "license": "MIT",
   "author": {

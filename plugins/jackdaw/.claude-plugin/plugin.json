@@ -1,6 +1,6 @@
 {
   "name": "jackdaw",
-  "version": "0.22.1",
+  "version": "0.22.4",
   "description": "Jackdaw automatically gives Claude Code query-relevant workspace context through MCP and lifecycle hooks.",
   "author": {
     "name": "Sentinel Development Group, Inc.",
