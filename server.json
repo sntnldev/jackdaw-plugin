@@ -1,17 +1,31 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "so.jackdaw/jackdaw",
   "title": "Jackdaw",
-  "description": "Your team's memory for AI tools: current, sourced context from Jackdaw's chat, wiki and tools.",
-  "version": "1.0.0",
+  "description": "Shared, cited team memory over MCP with per-user OAuth for Claude, ChatGPT, Codex, and Cursor.",
+  "version": "1.0.1",
   "websiteUrl": "https://jackdaw.so/docs/using-your-context/mcp",
+  "repository": {
+    "url": "https://github.com/sntnldev/jackdaw-plugin",
+    "source": "github",
+    "id": "1481204886"
+  },
+  "icons": [
+    {
+      "src": "https://jackdaw.so/brands/jackdaw/app-icon-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://jackdaw.so/brands/jackdaw/app-icon-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.jackdaw.so/mcp/"
     }
-  ],
-  "repository": {
-    "url": "https://github.com/sntnldev/jackdaw-plugin",
-    "source": "github"
-  }
+  ]
 }

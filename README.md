@@ -42,17 +42,31 @@ two you have, opens one sign-in, and then asks up to three things: whether to im
 repository's existing Claude Code memory notes, whether to turn Claude Code's own memory off (so
 there is one memory to keep current), and whether to switch on shared task tracking.
 
-**Cursor, Claude, ChatGPT, Gemini CLI and any other MCP client**
+**Cursor, Windsurf, Cline, Claude, ChatGPT, Gemini CLI and any other MCP client**
 
-Add Jackdaw's hosted MCP server. It signs you in with OAuth; there is nothing to paste.
+Add Jackdaw's hosted MCP server (`Streamable HTTP`, OAuth 2.1 with Dynamic Client Registration; no API key to paste):
 
+```json
+{
+  "mcpServers": {
+    "jackdaw": {
+      "url": "https://mcp.jackdaw.so/mcp/"
+    }
+  }
+}
 ```
-https://mcp.jackdaw.so/mcp/
+
+Or add it directly from the CLI:
+
+```sh
+# Claude Code (MCP only, no hooks)
+claude mcp add --transport http --scope user jackdaw https://mcp.jackdaw.so/mcp/
+
+# Codex CLI & IDE extension
+codex mcp add jackdaw --url https://mcp.jackdaw.so/mcp/
 ```
 
-Steps for each tool are in the [MCP guide](https://jackdaw.so/docs/using-your-context/mcp), and
-rolling the plugin out to a whole team is in
-[Roll out to your team](https://jackdaw.so/docs/using-your-context/team-rollout).
+Every OAuth token is bound to the authorizing teammate and workspace, with per-user permissions enforced before retrieval. See [Connect via MCP](https://jackdaw.so/docs/using-your-context/mcp), [Shared MCP memory with per-user permissions](https://jackdaw.so/docs/using-your-context/team-mcp-permissions), [Connect to ChatGPT and Codex](https://jackdaw.so/docs/tutorials/chatgpt), and [Roll out to your team](https://jackdaw.so/docs/using-your-context/team-rollout). Agents automating setup can read [`llms-install.md`](llms-install.md).
 
 ## Things to ask once it's connected
 
