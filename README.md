@@ -42,9 +42,21 @@ two you have, opens one sign-in, and then asks up to three things: whether to im
 repository's existing Claude Code memory notes, whether to turn Claude Code's own memory off (so
 there is one memory to keep current), and whether to switch on shared task tracking.
 
-**Cursor, Windsurf, Cline, Claude, ChatGPT, Gemini CLI and any other MCP client**
+**Cursor, Windsurf, Cline, VS Code, Claude Code, Codex (one command via npm)**
 
-Add Jackdaw's hosted MCP server (`Streamable HTTP`, OAuth 2.1 with Dynamic Client Registration; no API key to paste):
+Auto-detect your installed coding tools and add Jackdaw's hosted MCP server (`Streamable HTTP`, OAuth 2.1 with Dynamic Client Registration; no API key to paste):
+
+```sh
+npx jackdaw-mcp
+```
+
+Or try the zero-signup read-only sandbox first (`https://demo.jackdaw.so/mcp`, no account required):
+
+```sh
+claude mcp add --transport http jackdaw-demo https://demo.jackdaw.so/mcp
+```
+
+Or configure your MCP client manually (also works in Claude, ChatGPT, Gemini CLI, and any Streamable HTTP MCP client):
 
 ```json
 {
@@ -129,4 +141,4 @@ The plugin is open source under the MIT licence. Jackdaw itself is a hosted prod
 source. This repository is published from Jackdaw's main codebase, so please open an issue rather
 than a pull request, or write to hello@sntnl.dev.
 
-Try Jackdaw without an account at [demo.jackdaw.so](https://demo.jackdaw.so).
+Try Jackdaw without an account at [demo.jackdaw.so](https://demo.jackdaw.so), or query the same read-only sample workspace directly from any MCP client at `https://demo.jackdaw.so/mcp`.
