@@ -50,10 +50,10 @@ Auto-detect your installed coding tools and add Jackdaw's hosted MCP server (`St
 npx jackdaw-mcp
 ```
 
-Or try the zero-signup read-only sandbox first (`https://demo.jackdaw.so/mcp`, no account required):
+Or try the zero-signup read-only sandbox first (adds `jackdaw-demo` pointing at `https://demo.jackdaw.so/mcp`, no account required):
 
 ```sh
-claude mcp add --transport http jackdaw-demo https://demo.jackdaw.so/mcp
+npx jackdaw-mcp --demo
 ```
 
 Or configure your MCP client manually (also works in Claude, ChatGPT, Gemini CLI, and any Streamable HTTP MCP client):
@@ -141,4 +141,4 @@ The plugin is open source under the MIT licence. Jackdaw itself is a hosted prod
 source. This repository is published from Jackdaw's main codebase, so please open an issue rather
 than a pull request, or write to hello@sntnl.dev.
 
-Try Jackdaw without an account at [demo.jackdaw.so](https://demo.jackdaw.so), or query the same read-only sample workspace directly from any MCP client at `https://demo.jackdaw.so/mcp`.
+Try Jackdaw without an account at [demo.jackdaw.so](https://demo.jackdaw.so), or query the same read-only sample workspace directly from any MCP client with `npx jackdaw-mcp --demo` (`https://demo.jackdaw.so/mcp`).

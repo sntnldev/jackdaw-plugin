@@ -10,7 +10,7 @@ This guide is for AI coding agents (such as Cline, Claude Code, Codex, Cursor, a
 - **Authentication:** OAuth 2.1 with PKCE (`S256`) and Dynamic Client Registration (RFC 7591). No API keys or environment variables are needed.
 - **Protected resource metadata:** `https://mcp.jackdaw.so/.well-known/oauth-protected-resource`
 - **One-command setup CLI:** `npx jackdaw-mcp` (auto-detects Cursor, Windsurf, Cline, VS Code, Claude Code, Codex; supports `--dry-run`, `--scope project`, and `--remove`)
-- **Zero-signup read-only sandbox:** `https://demo.jackdaw.so/mcp` (read-only `get_context`, `read_evidence`, `query` against the sample Mostly Birds workspace, no OAuth required)
+- **Zero-signup read-only sandbox:** `https://demo.jackdaw.so/mcp` (or `npx jackdaw-mcp --demo` to register as `jackdaw-demo`; read-only `get_context`, `read_evidence`, `query` against the sample Mostly Birds workspace, no OAuth required)
 - **Documentation:** `https://jackdaw.so/docs/using-your-context/mcp`
 
 ## Configuration
